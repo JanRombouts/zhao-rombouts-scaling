@@ -1,0 +1,4 @@
+Experiment,min_col,max_col,min_row,max_row,frame0,Well,Filepath,channel_Bra,channel_H2B,channel_brightfield,frame_start_linear,frame_end_linear,nframes,rhohigh_avg_linear
+20240527,330,2330,320,1790,24,1,DB_LSM780NLO/20240527_rafl_brach_h2b_largeWell/,0,2,1,40,140,0.0,0.004199289291356132
+20241021,310,1980,480,1750,3,1,DB_LSM780NLO/20241021_rafl_brach_h2b_LargeWell/,0,1,2,35,135,0.0,0.005318218006305784
+20241022,310,2200,230,1700,23,1,DB_LSM780NLO/20241022_rafl_brach_h2b_LargeWell/,0,1,2,39,139,0.0,0.003945372406514971
