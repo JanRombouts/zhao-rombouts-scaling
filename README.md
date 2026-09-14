@@ -10,10 +10,10 @@ For remarks or questions regarding the code, you can contact [Jan Rombouts](mail
 
 ## Python scripts
 - nlpde_solver contains the code that we used to simulate the nonlocal advection-diffusion equation. In this file, solver classes are defined that are then used in the notebooks
-- nlpde_utils contains a number of helper functions that are used in multiple notebooks
+- nlpde_utils contains a number of helper functions that are used in multiple notebooks and scripts
+- the folder parameter_scans contains the Python scripts we used on the high performance computing cluster as well as csv files with parameters used. This folder also contains a markdown file with an explanation of which script was used for which type of parameter scan. These files are mostly included for inspection.
 
 ## Data
-
 The folder 'data' contains the processed data necessary to run the notebooks (not all data of the paper is contained here). In particular, it contains T+ cell density profiles for circular wells and micropatterned disks, and for a single large rectangular well. 
 
 This folder also contains example simulation data, which we use in the notebook that explains how simuilations were processed. 
