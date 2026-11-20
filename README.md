@@ -1,12 +1,13 @@
 # The limits of scaling in aggregation-driven patterning of cell collectives
 
-This repository contains code and data linked to the manuscript 'The limits of scaling in aggregation-driven patterning of cell collectives' by Zhao, Rombouts, Stokkermans, Erzberger and Aulehla (2026)
+This repository contains code and data linked to the manuscript 'The limits of scaling in aggregation-driven patterning of cell collectives' by Zhao, Rombouts, Stokkermans, Erzberger and Aulehla, Proceedings of the National Academy of Sciences, 2026
 
-Preprint:[![bioRxiv](https://img.shields.io/badge/bioRxiv-10.64898/2026.03.27.714601-green)](https://doi.org/10.64898/2026.03.27.714601)
+Link to article: [https://www.pnas.org/doi/10.1073/pnas.2617301123](https://www.pnas.org/doi/10.1073/pnas.2617301123)
 
 For remarks or questions regarding the code, you can contact [Jan Rombouts](mailto:jan.rombouts@ulb.be).
 
-# What is in this folder?
+
+# What is in this repository?
 
 ## Python scripts
 - nlpde_solver contains the code that we used to simulate the nonlocal advection-diffusion equation. In this file, solver classes are defined that are then used in the notebooks
@@ -24,3 +25,8 @@ Finally one CSV file that resulted from the cell segmentation is contained, whic
 
 The notebooks contain the essential information to reproduce the results in the paper. An explanation of what each notebook does can be found in the notebook itself. 
 
+# Links to other materials
+
+The raw imaging data is available on the BioImage Archive: [https://www.ebi.ac.uk/biostudies/bioimages/studies/S-BIAD3927](https://www.ebi.ac.uk/biostudies/bioimages/studies/S-BIAD3927). 
+
+An additional data repository containing the output of the simulations (parameter scans), as well as the cell position data obtained from the segmentation of the images, and cell tracks for a few experiments, is available at BioStudies: [https://www.ebi.ac.uk/biostudies/studies/S-BSST3378](https://www.ebi.ac.uk/biostudies/studies/S-BSST3378)
